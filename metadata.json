@@ -1,0 +1,6 @@
+{
+  "name": "RAG Assistant Pro",
+  "description": "A professional RAG-based customer support system featuring LangGraph workflows, PDF indexing, and Human-in-the-Loop escalation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
